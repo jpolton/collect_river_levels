@@ -1,5 +1,7 @@
 # collect_river_data
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=dee-mersey-water-levels)
+
 ### [Click here for graph](https://jpolton.github.io/collect_river_levels/index.html)
 
 The idea is to download River Dee data from the near realtime API (EA and NRW) to accumulate yearly files of data. Not all stations allow access to historical data, so the aim here is to accumate some.
